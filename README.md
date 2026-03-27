@@ -1,29 +1,29 @@
-# TÍTULO DO PROJETO
+# IGESC Conecta
 
-`CURSO`
+`Análise e Desenvolvimento de Sistemas`
 
-`DISCIPLINA`
+`Projeto: Desenvolvimento de um Sistema Sociotécnico Inovador`
 
-`SEMESTRE`
+`5º Semestre`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+Este projeto tem como objetivo modernizar a gestão interna do Instituto GESC (IGESC), substituindo o uso de planilhas por uma plataforma integrada. A solução permitirá centralizar informações e organizar os processos de forma mais eficiente, garantindo maior controle e acessibilidade aos dados.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+* Lucas Bebiano Xavier
+* Felipe van Oorschot
+* Ricardo José Teixeira da Silva Junior
+* Pedro Roberto Gomes Da Silva Abadia
+* Kenia Aparecida Caires Cardoso
+* Joao Victor Oliveira Santos
 
 ## Orientador
 
-* Nome completo do professor orientador
+* Sandra Maria Silveira
 
 ## Instruções de utilização
 
-Assim que a primeira versão do sistema estiver disponível, deverá complementar com as instruções de utilização. Descreva como instalar eventuais dependências e como executar a aplicação.
+Assim que a primeira versão do sistema estiver disponível, vamos complementar com as instruções de uso.
 
 # Documentação
 
